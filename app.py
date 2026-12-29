@@ -11,7 +11,7 @@ def home():
         <title>My Cloud App</title>
     </head>
     <body>
-        <h1>My Cloud App - Version  4</h1>
+        <h1>My Cloud App - Version 4</h1>
         <h2>Name: Jamuna budha</h2>
         <p>Welcome to my Cloud App!</p>
         <a href="/about">About</a>
